@@ -1,0 +1,19 @@
+# Data
+data/
+dataset/
+
+# Models
+models/
+*.pt
+*.pth
+*.h5
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
