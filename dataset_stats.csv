@@ -1,0 +1,8 @@
+Class,Train,Validation,Test
+Normal,1082,136,136
+Retinoblastoma (RB),204,25,26
+Choroidal Osteoma (CO),64,8,8
+Uveal Melanoma (UM),68,9,8
+Choroidal Hemangioma (CH),57,7,7
+Retinal Capillary Hemangioma (RCH),149,18,19
+Total,1624,203,204
